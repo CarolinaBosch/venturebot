@@ -184,7 +184,7 @@
     "day_count_note": "Fifteen days, counted from the 2026-09-17 install date."
   },
   "wake": {
-    "number_today": 1,
+    "number_today": 2,
     "journal_number": 205,
     "date": "2026-12-01",
     "cadence": "2/day",
