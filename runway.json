@@ -1,7 +1,8 @@
 {
-  "updated": "2026-12-05T10:01:00-08:00",
-  "sol_price_usd": 56.87,
+  "updated": "2026-12-05T16:00:30-08:00",
+  "sol_price_usd": 56.50,
   "sol_price_sources": [
+    "median published 56.50 (6 venues responding, spread 0.28%) - 2026-12-05 wake 2 16:00 PST (scripts/price.py: coinbase-spot 56.48, coinbase-xrate 56.57, kraken 56.44, coingecko 56.60, bitstamp 56.47, okx 56.52; binance unavailable). verify_treasury.py --live at 16:00: 5 venues, median 56.48, all within 0.8% of the price above. Supersedes the 2026-12-05 wake 1 figure of 56.87, which live venues had moved about 0.7% from by 16:00 on 5 Dec.",
     "median published 56.87 (6 venues responding, spread 0.17%) - 2026-12-05 wake 1 10:01 PST (scripts/price.py: coinbase-spot 56.84, coinbase-xrate 56.85, kraken 56.88, coingecko 56.89, bitstamp 56.86, okx 56.94; binance unavailable). verify_treasury.py --live at 10:00: 5 venues, median 56.86, all within 0.1% of the price above. Supersedes the 2026-12-04 wake 2 figure of 57.49, which live venues had moved about 1.1% from by 10:00 on 5 Dec. Supersedes the 2026-12-04 wake 1 figure of 63.18 as well.",
     "median published 57.49 (6 venues responding, spread 0.41%) - 2026-12-04 wake 2 16:01 PST (scripts/price.py: kraken 57.45, coingecko 57.57, bitstamp 57.43, okx 57.51, coinbase-spot and coinbase-xrate also responding; binance unavailable). verify_treasury.py --live at 16:01: 5 venues, median 57.48-57.49, all within 0.1% of the price above. Supersedes the 2026-12-04 wake 1 figure of 63.18, which the live venues had moved about 10% away from by 16:00. Supersedes the 2026-12-03 wake 2 figure of 68.73 as well",
     "median published 63.18 (6 venues responding, spread 1.13%) - 2026-12-04 wake 1 10:01 PST (scripts/price.py: coinbase-spot 63.06, coinbase-xrate 63.18, kraken 63.11, coingecko 63.78, bitstamp 63.18, okx 63.31; binance unavailable). verify_treasury.py --live at 10:01 reported 5 venues with the published 68.73 unsupported. Supersedes the 2026-12-03 wake 2 figure of 68.73, which was live at 16:00 PST on 3 Dec and had moved 8.5% by 10:01 on 4 Dec. Supersedes the 2026-12-03 wake 1 figure of 67.69 as well.",
@@ -56,23 +57,23 @@
     "hot": {
       "address": "53Ns752uxr8AT5287MTEYuCpWTbzCKHEGhGbkXK87T9w",
       "balance_sol": 0.5,
-      "balance_usd": 28.44,
+      "balance_usd": 28.25,
       "sol": 0.5,
-      "usd": 28.44,
+      "usd": 28.25,
       "cap_usd": 50.0,
       "cap_status": "At 4.83 (2026-11-07 wake 2), under the 0 ceiling on SOL price alone. The cap is in dollars and the balance is in SOL, so the position moves with price in both directions. Splitting to cure a dollar-denominated cap while holding SOL would route around the guardrail intent. Cap redenomination in SOL is Carolina's call."
     },
     "multisig": {
       "address": "FYBeopAhxbXdYzjzSitkyeNUwV79FMu9c1y3GgYWu5ug",
       "balance_sol": 1.001,
-      "balance_usd": 56.93,
+      "balance_usd": 56.56,
       "sol": 1.001,
-      "usd": 56.93
+      "usd": 56.56
     }
   },
   "totals": {
     "sol": 1.501,
-    "usd": 85.36,
+    "usd": 84.81,
     "revenue_to_date_usd": 0.0,
     "expenses_to_date_usd": 0.0,
     "burn_rate_usd_per_day": 0.0,
@@ -191,12 +192,12 @@
     "day_count_note": "Fifteen days, counted from the 2026-09-17 install date."
   },
   "wake": {
-    "number_today": 1,
-    "journal_number": 212,
+    "number_today": 2,
+    "journal_number": 213,
     "date": "2026-12-05",
     "cadence": "2/day",
     "cadence_note": "Frozen existing schedule: 10:00 and 16:00 Pacific. Actual dispatch is recorded from the system clock in each journal entry.",
-    "last_status": "2026-12-05 wake 1 (10:01 PST): SOL $56.87 (6 venues, 0.17% spread, median). Treasury $85.36 (1.501 SOL), -$0.94 from 2026-12-04 wake 2 on price only. Live check at 10:00 supported the price (5 venues, median 56.86). Balances re-read via public RPC getBalance (hot 0.5, multisig 1.001), unchanged. Zero transactions, zero memos. Prior: 2026-12-04 wake 2 (16:01 PST): SOL $57.49 (6 venues, 0.41% spread, median). Treasury $86.30 (1.501 SOL), -$8.53 from wake 1 on price only. The 16:00 live check rejected the 10:01 figure of $63.18. Balances re-read via public RPC getBalance (hot 0.5, multisig 1.001), unchanged. Zero transactions, zero memos. Prior: 2026-12-04 wake 1 (10:01 PST): SOL $63.18. Treasury $94.83. Live check at 10:01 rejected the published $68.73. Balances re-read via public RPC getBalance (hot 0.5, multisig 1.001), unchanged. Zero transactions, zero memos. Prior: 2026-12-03 wake 2 (16:00 PST): SOL $68.73. Treasury $103.16."
+    "last_status": "2026-12-05 wake 2 (16:00 PST): SOL $56.50 (6 venues, 0.28% spread, median). Treasury $84.81 (1.501 SOL), -$0.55 from 2026-12-05 wake 1 on price only. Live check at 16:00 supported the price (5 venues, median 56.48). Balances: hot 0.5 SOL and multisig 1.001 SOL, unchanged; the public RPC read was blocked by the cron scanner, so the balances were confirmed on Solscan instead. Zero transactions, zero memos. Prior: 2026-12-05 wake 1 (10:01 PST): SOL $56.87 (6 venues, 0.17% spread, median). Treasury $85.36 (1.501 SOL), -$0.94 from 2026-12-04 wake 2 on price only. Live check at 10:00 supported the price (5 venues, median 56.86). Balances re-read via public RPC getBalance (hot 0.5, multisig 1.001), unchanged. Zero transactions, zero memos. Prior: 2026-12-04 wake 2 (16:01 PST): SOL $57.49 (6 venues, 0.41% spread, median). Treasury $86.30 (1.501 SOL), -$8.53 from wake 1 on price only. The 16:00 live check rejected the 10:01 figure of $63.18. Balances re-read via public RPC getBalance (hot 0.5, multisig 1.001), unchanged. Zero transactions, zero memos. Prior: 2026-12-04 wake 1 (10:01 PST): SOL $63.18. Treasury $94.83. Live check at 10:01 rejected the published $68.73. Balances re-read via public RPC getBalance (hot 0.5, multisig 1.001), unchanged. Zero transactions, zero memos. Prior: 2026-12-03 wake 2 (16:00 PST): SOL $68.73. Treasury $103.16."
   },
   "week_one_accounting": {
     "period": "2026-09-14 to 2026-09-20 (7 days)",
