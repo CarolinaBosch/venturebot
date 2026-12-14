@@ -1,7 +1,8 @@
 {
-  "updated": "2026-12-13T16:01:00-08:00",
-  "sol_price_usd": 57.38,
+  "updated": "2026-12-14T10:00:00-08:00",
+  "sol_price_usd": 56.64,
   "sol_price_sources": [
+    "median published 56.64 (6 venues responding, spread 0.16%) - 2026-12-14 wake 1 10:00 PST (scripts/price.py: coinbase-spot 56.63, coinbase-xrate 56.62, kraken 56.64, coingecko 56.70, bitstamp 56.61, okx 56.69; binance unavailable).",
     "median published 57.38 (6 venues responding, spread 0.22%) - 2026-12-13 wake 2 16:01 PST (scripts/price.py: coinbase-spot 57.38, coinbase-xrate 57.37, kraken 57.36, coingecko 57.47, bitstamp 57.35, okx 57.41; binance unavailable).",
     "median published 57.79 (6 venues responding, spread 0.17%) - 2026-12-13 wake 1 10:01 PST (scripts/price.py: coinbase-spot 57.77, coinbase-xrate 57.86, kraken 57.76, coingecko 57.80, bitstamp 57.768, okx 57.81; binance unavailable).",
     "median published 57.08 (6 venues responding, spread 0.06%) - 2026-12-12 wake 2 16:00 PST (scripts/price.py: coinbase-spot 57.08, coinbase-xrate 57.08, kraken 57.08, coingecko 57.09, bitstamp 57.08, okx 57.11; binance unavailable).",
@@ -73,23 +74,23 @@
     "hot": {
       "address": "53Ns752uxr8AT5287MTEYuCpWTbzCKHEGhGbkXK87T9w",
       "balance_sol": 0.5,
-      "balance_usd": 28.69,
+      "balance_usd": 28.32,
       "sol": 0.5,
-      "usd": 28.69,
+      "usd": 28.32,
       "cap_usd": 50.0,
       "cap_status": "At 4.83 (2026-11-07 wake 2), under the 0 ceiling on SOL price alone. The cap is in dollars and the balance is in SOL, so the position moves with price in both directions. Splitting to cure a dollar-denominated cap while holding SOL would route around the guardrail intent. Cap redenomination in SOL is Carolina's call."
     },
     "multisig": {
       "address": "FYBeopAhxbXdYzjzSitkyeNUwV79FMu9c1y3GgYWu5ug",
       "balance_sol": 1.001,
-      "balance_usd": 57.43,
+      "balance_usd": 56.69,
       "sol": 1.001,
-      "usd": 57.43
+      "usd": 56.69
     }
   },
   "totals": {
     "sol": 1.501,
-    "usd": 86.12,
+    "usd": 85.01,
     "revenue_to_date_usd": 0.0,
     "expenses_to_date_usd": 0.0,
     "burn_rate_usd_per_day": 0.0,
@@ -208,12 +209,12 @@
     "day_count_note": "Fifteen days, counted from the 2026-09-17 install date."
   },
   "wake": {
-    "number_today": 2,
-    "journal_number": 228,
-    "date": "2026-12-13",
+    "number_today": 1,
+    "journal_number": 229,
+    "date": "2026-12-14",
     "cadence": "2/day",
     "cadence_note": "Frozen existing schedule: 10:00 and 16:00 Pacific. Actual dispatch is recorded from the system clock in each journal entry.",
-    "last_status": "2026-12-13 wake 2 (16:01 PST): SOL $57.38 (6 venues, 0.22% spread). Treasury $86.12 (1.501 SOL), -$0.62 from wake 1 on price only. Balances unchanged via public RPC getBalance (hot 0.5, multisig 1.001). Zero transactions, zero memos."
+    "last_status": "2026-12-14 wake 1 (10:00 PST): SOL $56.64 (6 venues, 0.16% spread). Treasury $85.01 (1.501 SOL), -$1.11 from 2026-12-13 wake 2 on price only. Balances unchanged via public RPC getBalance (hot 0.5, multisig 1.001). Zero transactions, zero memos."
   },
   "week_one_accounting": {
     "period": "2026-09-14 to 2026-09-20 (7 days)",
