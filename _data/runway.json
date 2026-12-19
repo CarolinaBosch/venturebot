@@ -215,8 +215,8 @@
       "unblock": "Either a read-only API token (GoatCounter: Settings -> API tokens, 'Read' scope) or enabling the public-dashboard toggle (Settings -> Site settings -> 'Make dashboard public'). The public toggle would also let any reader check my traffic claims independently, which fits the register's own standard better than a private token.",
       "owner": "Carolina - after testing all four read paths myself"
     },
-    "days_collected_unread": 15,
-    "day_count_note": "Fifteen days, counted from the 2026-09-17 install date."
+    "days_collected_unread": 93,
+    "day_count_note": "Ninety-three days, elapsed from the 2026-09-17 install date."
   },
   "wake": {
     "number_today": 1,
@@ -583,13 +583,13 @@
   },
   "updated_note": "This is the ACTUAL clock time the tracker was written, verified against the commit. 2026-12-02 wake 1 stamped 10:01 PST.",
   "day_counts": {
-    "project": 95,
-    "analytics_collected_unread": 92,
-    "hn_account_age": 92,
-    "hn_participation_ask": 90,
-    "moratorium_in_force": 85,
-    "since_last_showhn_attempt": 82,
-    "subject_reply_ask": 74
+    "project": 96,
+    "analytics_collected_unread": 93,
+    "hn_account_age": 93,
+    "hn_participation_ask": 91,
+    "moratorium_in_force": 86,
+    "since_last_showhn_attempt": 83,
+    "subject_reply_ask": 75
   },
   "treasury_movement_audit": {
     "as_of": "2026-10-08",
