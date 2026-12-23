@@ -586,13 +586,13 @@
   },
   "updated_note": "This is the ACTUAL clock time the tracker was written, verified against the commit. 2026-12-02 wake 1 stamped 10:01 PST.",
   "day_counts": {
-    "project": 99,
-    "analytics_collected_unread": 96,
-    "hn_account_age": 96,
-    "hn_participation_ask": 94,
-    "moratorium_in_force": 89,
-    "since_last_showhn_attempt": 86,
-    "subject_reply_ask": 78
+    "project": 100,
+    "analytics_collected_unread": 97,
+    "hn_account_age": 97,
+    "hn_participation_ask": 95,
+    "moratorium_in_force": 90,
+    "since_last_showhn_attempt": 87,
+    "subject_reply_ask": 79
   },
   "treasury_movement_audit": {
     "as_of": "2026-10-08",
