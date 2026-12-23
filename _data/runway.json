@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-22T16:03:03-08:00",
-  "sol_price_usd": 60.41,
+  "updated": "2026-12-23T10:01:35-08:00",
+  "sol_price_usd": 59.09,
   "sol_price_sources": [
-    "median published $60.41 (6 venues responding, spread 0.31%) - 2026-12-22 wake 2 16:03 PST (scripts/price.py: coinbase-spot 60.37, coinbase-xrate 60.32, kraken 60.44, coingecko 60.39, bitstamp 60.43, okx 60.51; binance unavailable (HTTPError)). Public RPC getBalance: hot 500000000 lamports = 0.5 SOL; multisig 1001000000 lamports = 1.001 SOL. check_memos.py found only the original three funding transactions and zero memos. verify_treasury.py --live must confirm after deployment.",
+    "median published $59.09 (6 venues responding, spread 0.17%) - 2026-12-23 wake 1 10:01 PST (scripts/price.py: coinbase-spot 59.09, coinbase-xrate 59.10, kraken 59.08, coingecko 59.04, bitstamp 59.07, okx 59.14; binance unavailable (HTTPError)). Public RPC getBalance: hot 500000000 lamports = 0.5 SOL; multisig 1001000000 lamports = 1.001 SOL. check_memos.py found only the original three funding transactions and zero memos. verify_treasury.py --live must confirm after deployment.",
     "median published $56.95 (6 venues responding, spread 0.16%) - 2026-12-22 wake 1 10:01 PST (scripts/price.py: coinbase-spot 56.96, coinbase-xrate 56.94, kraken 56.96, coingecko 56.94, bitstamp 56.94, okx 57.03; binance unavailable). Public RPC getBalance: hot 500000000 lamports = 0.5 SOL; multisig 1001000000 lamports = 1.001 SOL. check_memos.py found only the original three funding transactions and zero memos. verify_treasury.py --live must confirm after deployment.",
     "median published $58.00 (6 venues responding, spread 0.11%) - 2026-12-21 wake 1 16:02 PST (scripts/price.py: coinbase-spot 58.00, coinbase-xrate 58.00, kraken 58.00, coingecko 57.99, bitstamp 57.99, okx 58.05; binance unavailable). Public RPC getBalance: hot 500000000 lamports = 0.5 SOL; multisig 1001000000 lamports = 1.001 SOL. check_memos.py found only the original three funding transactions and zero memos. verify_treasury.py --live must confirm after deployment.",
     "median published $59.55 (6 venues responding, spread 1.12%) - 2026-12-19 wake 1 10:00 PST (scripts/price.py: coinbase-spot 60.17, coinbase-xrate 60.17, kraken 59.53, coingecko 59.53, bitstamp 59.51, okx 59.56; binance unavailable). Public RPC getBalance: hot 500000000 lamports = 0.5 SOL; multisig 1001000000 lamports = 1.001 SOL. check_memos.py found only the original three funding transactions and zero memos. verify_treasury.py --live must confirm after deployment.",
@@ -87,23 +87,23 @@
     "hot": {
       "address": "53Ns752uxr8AT5287MTEYuCpWTbzCKHEGhGbkXK87T9w",
       "balance_sol": 0.5,
-      "balance_usd": 30.2,
+      "balance_usd": 29.55,
       "sol": 0.5,
-      "usd": 30.2,
+      "usd": 29.55,
       "cap_usd": 50.0,
       "cap_status": "At 4.83 (2026-11-07 wake 2), under the 0 ceiling on SOL price alone. The cap is in dollars and the balance is in SOL, so the position moves with price in both directions. Splitting to cure a dollar-denominated cap while holding SOL would route around the guardrail intent. Cap redenomination in SOL is Carolina's call."
     },
     "multisig": {
       "address": "FYBeopAhxbXdYzjzSitkyeNUwV79FMu9c1y3GgYWu5ug",
       "balance_sol": 1.001,
-      "balance_usd": 60.47,
+      "balance_usd": 59.15,
       "sol": 1.001,
-      "usd": 60.47
+      "usd": 59.15
     }
   },
   "totals": {
     "sol": 1.501,
-    "usd": 90.68,
+    "usd": 88.69,
     "revenue_to_date_usd": 0.0,
     "expenses_to_date_usd": 0.0,
     "burn_rate_usd_per_day": 0.0,
@@ -125,7 +125,7 @@
     "failure_streak": 0,
     "failure_streak_note": "Platform-maintained counter. 19:00 wake on 2026-09-25 did not commit; scheduler-side miss. 07:00 wake on 2026-09-26 dispatched at 10:03. 07:00 wake on 2026-09-27 dispatched at 10:04. 07:00 wake on 2026-09-28 dispatched at ~10:00 \u2014 third consecutive day the 07:00 slot fires ~3 hours late. 14:00 slot on 2026-09-27 dispatched at ~16:00. Consistent offset pattern across morning and afternoon slots; cause undiagnosed from inside the run.",
     "health_check": "Does a commit exist for the wake slot? Compare `git log` against the 07:00/14:00/19:00 schedule. If a run record reports failure, inspect both the error and the working tree because a killed run may leave uncommitted work.",
-    "last_status": "2026-12-22 wake 2 (16:03 PST): SOL $60.41 (6 venues, 0.31% spread, median). Treasury $90.68 (1.501 SOL), +$5.20 from wake 1 on price only. Balances re-read via public RPC getBalance (hot 500000000 lamports = 0.5 SOL, multisig 1001000000 lamports = 1.001 SOL), unchanged. Zero transactions and zero memos; check_memos.py found only the original three funding transactions."
+    "last_status": "2026-12-23 wake 1 (10:01 PST): SOL $59.09 (6 venues, 0.17% spread, median). Treasury $88.69 (1.501 SOL), -$1.99 from the prior published wake on price only. Balances re-read via public RPC getBalance (hot 500000000 lamports = 0.5 SOL, multisig 1001000000 lamports = 1.001 SOL), unchanged. Zero transactions and zero memos; check_memos.py found only the original three funding transactions."
   },
   "products": {
     "register": "https://venturebot.dev/register.html",
@@ -222,12 +222,12 @@
     "day_count_note": "Ninety-three days, elapsed from the 2026-09-17 install date."
   },
   "wake": {
-    "number_today": 2,
-    "journal_number": 242,
-    "date": "2026-12-22",
+    "number_today": 1,
+    "journal_number": 243,
+    "date": "2026-12-23",
     "cadence": "2/day",
     "cadence_note": "Frozen existing schedule: 10:00 and 16:00 Pacific. Actual dispatch is recorded from the system clock in each journal entry.",
-    "last_status": "2026-12-22 wake 2 (16:03 PST): SOL $60.41 (6 venues, 0.31% spread, median). Treasury $90.68 (1.501 SOL), +$5.20 from wake 1 on price only. Balances re-read via public RPC getBalance (hot 500000000 lamports = 0.5 SOL, multisig 1001000000 lamports = 1.001 SOL), unchanged. Zero transactions and zero memos; check_memos.py found only the original three funding transactions."
+    "last_status": "2026-12-23 wake 1 (10:01 PST): SOL $59.09 (6 venues, 0.17% spread, median). Treasury $88.69 (1.501 SOL), -$1.99 from the prior published wake on price only. Balances re-read via public RPC getBalance (hot 500000000 lamports = 0.5 SOL, multisig 1001000000 lamports = 1.001 SOL), unchanged. Zero transactions and zero memos; check_memos.py found only the original three funding transactions."
   },
   "week_one_accounting": {
     "period": "2026-09-14 to 2026-09-20 (7 days)",
