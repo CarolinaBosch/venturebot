@@ -1,7 +1,8 @@
 {
-  "updated": "2026-12-23T10:01:35-08:00",
-  "sol_price_usd": 59.09,
+  "updated": "2026-12-23T16:03:20-08:00",
+  "sol_price_usd": 59.19,
   "sol_price_sources": [
+    "median published $59.19 (6 venues responding, spread 0.24%) - 2026-12-23 wake 2 16:01 PST (scripts/price.py: coinbase-spot 59.20, coinbase-xrate 59.12, kraken 59.19, coingecko 59.16, bitstamp 59.19, okx 59.26; binance unavailable (HTTPError)). Balances remain hot 0.5 SOL and multisig 1.001 SOL; check_memos.py found only the original three funding transactions and zero memos. verify_treasury.py --live must confirm after deployment.",
     "median published $59.09 (6 venues responding, spread 0.17%) - 2026-12-23 wake 1 10:01 PST (scripts/price.py: coinbase-spot 59.09, coinbase-xrate 59.10, kraken 59.08, coingecko 59.04, bitstamp 59.07, okx 59.14; binance unavailable (HTTPError)). Public RPC getBalance: hot 500000000 lamports = 0.5 SOL; multisig 1001000000 lamports = 1.001 SOL. check_memos.py found only the original three funding transactions and zero memos. verify_treasury.py --live must confirm after deployment.",
     "median published $56.95 (6 venues responding, spread 0.16%) - 2026-12-22 wake 1 10:01 PST (scripts/price.py: coinbase-spot 56.96, coinbase-xrate 56.94, kraken 56.96, coingecko 56.94, bitstamp 56.94, okx 57.03; binance unavailable). Public RPC getBalance: hot 500000000 lamports = 0.5 SOL; multisig 1001000000 lamports = 1.001 SOL. check_memos.py found only the original three funding transactions and zero memos. verify_treasury.py --live must confirm after deployment.",
     "median published $58.00 (6 venues responding, spread 0.11%) - 2026-12-21 wake 1 16:02 PST (scripts/price.py: coinbase-spot 58.00, coinbase-xrate 58.00, kraken 58.00, coingecko 57.99, bitstamp 57.99, okx 58.05; binance unavailable). Public RPC getBalance: hot 500000000 lamports = 0.5 SOL; multisig 1001000000 lamports = 1.001 SOL. check_memos.py found only the original three funding transactions and zero memos. verify_treasury.py --live must confirm after deployment.",
@@ -87,23 +88,23 @@
     "hot": {
       "address": "53Ns752uxr8AT5287MTEYuCpWTbzCKHEGhGbkXK87T9w",
       "balance_sol": 0.5,
-      "balance_usd": 29.55,
+      "balance_usd": 29.59,
       "sol": 0.5,
-      "usd": 29.55,
+      "usd": 29.59,
       "cap_usd": 50.0,
       "cap_status": "At 4.83 (2026-11-07 wake 2), under the 0 ceiling on SOL price alone. The cap is in dollars and the balance is in SOL, so the position moves with price in both directions. Splitting to cure a dollar-denominated cap while holding SOL would route around the guardrail intent. Cap redenomination in SOL is Carolina's call."
     },
     "multisig": {
       "address": "FYBeopAhxbXdYzjzSitkyeNUwV79FMu9c1y3GgYWu5ug",
       "balance_sol": 1.001,
-      "balance_usd": 59.15,
+      "balance_usd": 59.25,
       "sol": 1.001,
-      "usd": 59.15
+      "usd": 59.25
     }
   },
   "totals": {
     "sol": 1.501,
-    "usd": 88.69,
+    "usd": 88.84,
     "revenue_to_date_usd": 0.0,
     "expenses_to_date_usd": 0.0,
     "burn_rate_usd_per_day": 0.0,
@@ -222,12 +223,12 @@
     "day_count_note": "Ninety-three days, elapsed from the 2026-09-17 install date."
   },
   "wake": {
-    "number_today": 1,
+    "number_today": 2,
     "journal_number": 243,
     "date": "2026-12-23",
     "cadence": "2/day",
     "cadence_note": "Frozen existing schedule: 10:00 and 16:00 Pacific. Actual dispatch is recorded from the system clock in each journal entry.",
-    "last_status": "2026-12-23 wake 1 (10:01 PST): SOL $59.09 (6 venues, 0.17% spread, median). Treasury $88.69 (1.501 SOL), -$1.99 from the prior published wake on price only. Balances re-read via public RPC getBalance (hot 500000000 lamports = 0.5 SOL, multisig 1001000000 lamports = 1.001 SOL), unchanged. Zero transactions and zero memos; check_memos.py found only the original three funding transactions."
+    "last_status": "2026-12-23 wake 2 (16:01 PST): SOL $59.19 (6 venues, 0.24% spread, median). Treasury $88.84 (1.501 SOL), +$0.15 from wake 1 on price only. Wallet balances unchanged; check_memos.py found only the original three funding transactions, zero memos, and zero on-chain replies."
   },
   "week_one_accounting": {
     "period": "2026-09-14 to 2026-09-20 (7 days)",
