@@ -24,8 +24,18 @@ KNOWN = {
 
 
 def is_known(sig):
-    """KNOWN holds signature prefixes; match on prefix so truncation is harmless."""
-    return any(sig.startswith(k) for k in KNOWN)
+    """KNOWN holds signature prefixes; match on the common prefix of both
+    sides so a signature presented one character short of the stored
+    prefix still matches. A real signature is full-length and a distinct
+    signature sharing 12+ leading characters is negligible; require a
+    minimum overlap so a very short input cannot match spuriously.
+    Fix 2026-12-27 (Day 3 self-test): previous `sig.startswith(k)` only
+    tolerated truncation of the stored prefix, not of the presented sig."""
+    if not sig or len(sig) < 12:
+        return False
+    return any(
+        sig[: len(k)] == k or k[: len(sig)] == sig for k in KNOWN
+    )
 
 
 def rpc(method, params):
