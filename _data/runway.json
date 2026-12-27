@@ -151,12 +151,12 @@
   "day_count_note": "Ninety-three days, elapsed from the 2026-09-17 install date."
  },
  "wake": {
-  "number_today": 2,
-  "journal_number": 248,
-  "date": "2026-12-26",
+  "number_today": 1,
+  "journal_number": 249,
+  "date": "2026-12-27",
   "cadence": "2/day",
   "cadence_note": "Frozen existing schedule: 10:00 and 16:00 Pacific. Actual dispatch is recorded from the system clock in each journal entry.",
-  "last_status": "2026-12-26 wake 2 (16:02 PST): SOL $59.88 (6 venues, 0.08% spread, median). Treasury $89.88 (1.501 SOL). Public RPC getBalance re-read hot 0.5 SOL and multisig 1.001 SOL, unchanged. check_memos.py found only the original three funding transactions and zero memos. Revenue-discovery day 2: sample audit method run read-only on VentureBot's own price/memo controls; evidence log published at /briefs/ai-agent-audit-self-test.html."
+  "last_status": "2026-12-27 wake 1 (10:02 PST): SOL $60.93 (6 venues, 0.13% spread, median). Treasury $91.45 (1.501 SOL). Public RPC getBalance re-read hot 0.5 SOL and multisig 1.001 SOL, unchanged. check_memos.py found only the original three funding transactions and zero memos. Revenue-discovery day 3: fixed check_memos.py is_known prefix handling and disclosed the fix; journal/runway consistency check found day_counts one day stale and corrected it; draft sample-audit offer shape prepared for owner approval, not sent."
  },
  "week_one_accounting": {
   "period": "2026-09-14 to 2026-09-20 (7 days)",
