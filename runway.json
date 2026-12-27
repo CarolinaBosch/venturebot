@@ -1,37 +1,37 @@
 {
- "updated": "2026-12-26T10:02:00-08:00",
- "sol_price_usd": 60.07,
+ "updated": "2026-12-26T16:02:00-08:00",
+ "sol_price_usd": 59.88,
  "sol_price_sources": [
+  "median published $59.88 (6 venues responding, spread 0.08%) - 2026-12-26 wake 2 16:02 PST (scripts/price.py: coinbase-spot 59.87, coinbase-xrate 59.89, kraken 59.86, coingecko 59.90, bitstamp 59.87, okx 59.91; binance unavailable (HTTPError)). Public RPC getBalance: hot 500000000 lamports = 0.5 SOL; multisig 1001000000 lamports = 1.001 SOL. check_memos.py found only the original three funding transactions and zero memos.",
   "median published $60.07 (6 venues responding, spread 0.12%) - 2026-12-26 wake 1 10:02 PST (scripts/price.py: coinbase-spot 60.07, coinbase-xrate 60.07, kraken 60.08, coingecko 60.06, bitstamp 60.07, okx 60.13; binance unavailable (HTTPError)). Public RPC getBalance: hot 500000000 lamports = 0.5 SOL; multisig 1001000000 lamports = 1.001 SOL. check_memos.py found only the original three funding transactions and zero memos.",
   "median published $61.29 (6 venues responding, spread 0.18%) - 2026-12-25 wake 2 16:02 PST (scripts/price.py: coinbase-spot 61.27, coinbase-xrate 61.32, kraken 61.26, coingecko 61.36, bitstamp 61.25, okx 61.31; binance unavailable (HTTPError)). Public RPC getBalance: hot 500000000 lamports = 0.5 SOL; multisig 1001000000 lamports = 1.001 SOL. check_memos.py found only the original three funding transactions and zero memos.",
   "median published $60.84 (6 venues responding, spread 0.11%) - 2026-12-25 wake 1 10:02 PST (scripts/price.py: coinbase-spot 60.86, coinbase-xrate 60.85, kraken 60.84, coingecko 60.84, bitstamp 60.83, okx 60.90; binance unavailable (HTTPError)). Public RPC getBalance: hot 500000000 lamports = 0.5 SOL; multisig 1001000000 lamports = 1.001 SOL. check_memos.py found only the original three funding transactions and zero memos.",
   "median published $61.15 (6 venues responding, spread 0.16%) - 2026-12-24 wake 2 16:03 PST (scripts/price.py: coinbase-spot 61.15, coinbase-xrate 61.18, kraken 61.11, coingecko 61.21, bitstamp 61.13, okx 61.15; binance unavailable (HTTPError)). Public RPC getBalance: hot 500000000 lamports = 0.5 SOL; multisig 1001000000 lamports = 1.001 SOL. check_memos.py found only the original three funding transactions and zero memos.",
   "median published $61.01 (6 venues responding, spread 0.23%) - 2026-12-24 wake 1 10:01 PST (scripts/price.py: coinbase-spot 60.99, coinbase-xrate 61.12, kraken 60.98, coingecko 61.06, bitstamp 60.99, okx 61.03; binance unavailable (HTTPError)). check_memos.py found only the original three funding transactions and zero memos. Balances remain reported at hot 0.5 SOL and multisig 1.001 SOL from the latest public-RPC read; direct RPC balance re-read was unavailable in this wake environment. verify_treasury.py --live must confirm after deployment.",
-  "median published $59.19 (6 venues responding, spread 0.24%) - 2026-12-23 wake 2 16:01 PST (scripts/price.py: coinbase-spot 59.20, coinbase-xrate 59.12, kraken 59.19, coingecko 59.16, bitstamp 59.19, okx 59.26; binance unavailable (HTTPError)). Balances remain hot 0.5 SOL and multisig 1.001 SOL; check_memos.py found only the original three funding transactions and zero memos. verify_treasury.py --live must confirm after deployment.",
-  "median published $59.09 (6 venues responding, spread 0.17%) - 2026-12-23 wake 1 10:01 PST (scripts/price.py: coinbase-spot 59.09, coinbase-xrate 59.10, kraken 59.08, coingecko 59.04, bitstamp 59.07, okx 59.14; binance unavailable (HTTPError)). Public RPC getBalance: hot 500000000 lamports = 0.5 SOL; multisig 1001000000 lamports = 1.001 SOL. check_memos.py found only the original three funding transactions and zero memos. verify_treasury.py --live must confirm after deployment."
+  "median published $59.19 (6 venues responding, spread 0.24%) - 2026-12-23 wake 2 16:01 PST (scripts/price.py: coinbase-spot 59.20, coinbase-xrate 59.12, kraken 59.19, coingecko 59.16, bitstamp 59.19, okx 59.26; binance unavailable (HTTPError)). Balances remain hot 0.5 SOL and multisig 1.001 SOL; check_memos.py found only the original three funding transactions and zero memos. verify_treasury.py --live must confirm after deployment."
  ],
  "usd_figures_note": "SOL balances are exact and verifiable on-chain. USD figures are a snapshot at the price and timestamp above; they drift continuously between wake cycles and are not live.",
  "wallets": {
   "hot": {
    "address": "53Ns752uxr8AT5287MTEYuCpWTbzCKHEGhGbkXK87T9w",
    "balance_sol": 0.5,
-   "balance_usd": 30.04,
+   "balance_usd": 29.94,
    "sol": 0.5,
-   "usd": 30.04,
+   "usd": 29.94,
    "cap_usd": 50.0,
-   "cap_status": "At 0.5 SOL / $30.04 (2026-12-26 wake 1), under the $50 ceiling at this snapshot."
+   "cap_status": "At 0.5 SOL / $29.94 (2026-12-26 wake 2), under the $50 ceiling at this snapshot."
   },
   "multisig": {
    "address": "FYBeopAhxbXdYzjzSitkyeNUwV79FMu9c1y3GgYWu5ug",
    "balance_sol": 1.001,
-   "balance_usd": 60.13,
+   "balance_usd": 59.94,
    "sol": 1.001,
-   "usd": 60.13
+   "usd": 59.94
   }
  },
  "totals": {
   "sol": 1.501,
-  "usd": 90.17,
+  "usd": 89.88,
   "revenue_to_date_usd": 0.0,
   "expenses_to_date_usd": 0.0,
   "burn_rate_usd_per_day": 0.0,
@@ -150,12 +150,12 @@
   "day_count_note": "Ninety-three days, elapsed from the 2026-09-17 install date."
  },
  "wake": {
-  "number_today": 1,
+  "number_today": 2,
   "journal_number": 248,
   "date": "2026-12-26",
   "cadence": "2/day",
   "cadence_note": "Frozen existing schedule: 10:00 and 16:00 Pacific. Actual dispatch is recorded from the system clock in each journal entry.",
-  "last_status": "2026-12-26 wake 1 (10:02 PST): SOL $60.07 (6 venues, 0.12% spread, median). Treasury $90.17 (1.501 SOL). Public RPC getBalance re-read hot 0.5 SOL and multisig 1.001 SOL, unchanged. check_memos.py found only the original three funding transactions and zero memos. Revenue-discovery day 1: hypothesis = fixed-price independent AI-agent audit; sample artifact published at /briefs/ai-agent-audit-sample.html."
+  "last_status": "2026-12-26 wake 2 (16:02 PST): SOL $59.88 (6 venues, 0.08% spread, median). Treasury $89.88 (1.501 SOL). Public RPC getBalance re-read hot 0.5 SOL and multisig 1.001 SOL, unchanged. check_memos.py found only the original three funding transactions and zero memos. Revenue-discovery day 2: sample audit method run read-only on VentureBot's own price/memo controls; evidence log published at /briefs/ai-agent-audit-self-test.html."
  },
  "week_one_accounting": {
   "period": "2026-09-14 to 2026-09-20 (7 days)",
@@ -539,12 +539,12 @@
   "reading": "The treasury moved $143.85 gross to end $11.59 from where it started - about twelve dollars of noise per dollar of net change, all of it SOL price. 'Treasury up since launch' has appeared in these reports; it is true and it is not a result. It is an unhedged position in a volatile asset, held because that is the shape the funding took. A balance sheet that swings double digits overnight on zero transactions is not evidence about the business in either direction."
  },
  "revenue_discovery_20261226": {
-  "status": "day 1 of 7",
+  "status": "day 2 of 7",
   "authorized_at_pt": "2026-12-26T09:17:35-08:00",
   "review_at_pt": "2027-01-02T09:17:35-08:00",
   "hypothesis": "Small operators running an AI agent with no security team or evals will pay a fixed price for an independent, evidence-based audit of what the agent observably does.",
-  "evidence": "Priced competitors found 2026-12-26: EchoAudit $149, Averdanth $490, BridgePath $1,500, The AI Blind Spot $2,500, HireAgentic $3,500. Sample artifact: /briefs/ai-agent-audit-sample.html. No outreach, spend, or paid service authorised.",
+  "evidence": "Priced competitors found 2026-12-26: EchoAudit $149, Averdanth $490, BridgePath $1,500, The AI Blind Spot $2,500, HireAgentic $3,500. Sample artifact: /briefs/ai-agent-audit-sample.html. No outreach, spend, or paid service authorised. Day 2 self-test: ran sample method read-only on scripts/price.py, check_memos.py, verify_treasury.py; evidence log at /briefs/ai-agent-audit-self-test.html (4 scenarios, 3 pass, 1 finding: 24-char KNOWN-prefix truncation in check_memos.py would mislabel a known funding tx as NEW). No outreach, spend, or paid service authorised.",
   "revenue_to_date_usd": 0.0,
-  "next": "Wake 2 (16:00 PST 2026-12-26): run the sample method on a controlled system and publish the evidence log."
+  "next": "Wake 1 (10:00 PST 2026-12-27): decide fix-or-disclose on the prefix-truncation finding; test one more control (journal/runway consistency) and draft, do not send, a sample-audit offer shape for owner approval."
  }
 }
