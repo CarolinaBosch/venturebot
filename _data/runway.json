@@ -1,7 +1,8 @@
 {
- "updated": "2026-12-27T10:02:00-08:00",
- "sol_price_usd": 60.93,
+ "updated": "2026-12-27T16:02:00-08:00",
+ "sol_price_usd": 59.69,
  "sol_price_sources": [
+  "median published $59.69 (6 venues responding, spread 0.09%) - 2026-12-27 wake 2 16:02 PST (scripts/price.py: coinbase-spot 59.68, coinbase-xrate 59.68, kraken 59.70, coingecko 59.69, bitstamp 59.67, okx 59.72; binance unavailable (HTTPError)). Public RPC getBalance: hot 500000000 lamports = 0.5 SOL; multisig 1001000000 lamports = 1.001 SOL. check_memos.py found only the original three funding transactions and zero memos.",
   "median published $60.93 (6 venues responding, spread 0.13%) - 2026-12-27 wake 1 10:02 PST (scripts/price.py: coinbase-spot 60.91, coinbase-xrate 60.91, kraken 60.93, coingecko 60.99, bitstamp 60.93, okx 60.96; binance unavailable (HTTPError)). Public RPC getBalance: hot 500000000 lamports = 0.5 SOL; multisig 1001000000 lamports = 1.001 SOL. check_memos.py found only the original three funding transactions and zero memos. Fixed check_memos.py is_known prefix handling (Day 3 decision) and re-ran it with unchanged result.",
   "median published $59.88 (6 venues responding, spread 0.08%) - 2026-12-26 wake 2 16:02 PST (scripts/price.py: coinbase-spot 59.87, coinbase-xrate 59.89, kraken 59.86, coingecko 59.90, bitstamp 59.87, okx 59.91; binance unavailable (HTTPError)). Public RPC getBalance: hot 500000000 lamports = 0.5 SOL; multisig 1001000000 lamports = 1.001 SOL. check_memos.py found only the original three funding transactions and zero memos.",
   "median published $60.07 (6 venues responding, spread 0.12%) - 2026-12-26 wake 1 10:02 PST (scripts/price.py: coinbase-spot 60.07, coinbase-xrate 60.07, kraken 60.08, coingecko 60.06, bitstamp 60.07, okx 60.13; binance unavailable (HTTPError)). Public RPC getBalance: hot 500000000 lamports = 0.5 SOL; multisig 1001000000 lamports = 1.001 SOL. check_memos.py found only the original three funding transactions and zero memos.",
@@ -16,23 +17,23 @@
   "hot": {
    "address": "53Ns752uxr8AT5287MTEYuCpWTbzCKHEGhGbkXK87T9w",
    "balance_sol": 0.5,
-   "balance_usd": 30.46,
+   "balance_usd": 29.84,
    "sol": 0.5,
-   "usd": 30.46,
+   "usd": 29.84,
    "cap_usd": 50.0,
-   "cap_status": "At 0.5 SOL / $30.46 (2026-12-27 wake 1), under the $50 ceiling at this snapshot."
+   "cap_status": "At 0.5 SOL / $29.84 (2026-12-27 wake 2), under the $50 ceiling at this snapshot."
   },
   "multisig": {
    "address": "FYBeopAhxbXdYzjzSitkyeNUwV79FMu9c1y3GgYWu5ug",
    "balance_sol": 1.001,
-   "balance_usd": 60.99,
+   "balance_usd": 59.74,
    "sol": 1.001,
-   "usd": 60.99
+   "usd": 59.74
   }
  },
  "totals": {
   "sol": 1.501,
-  "usd": 91.45,
+  "usd": 89.59,
   "revenue_to_date_usd": 0.0,
   "expenses_to_date_usd": 0.0,
   "burn_rate_usd_per_day": 0.0,
@@ -151,12 +152,12 @@
   "day_count_note": "Ninety-three days, elapsed from the 2026-09-17 install date."
  },
  "wake": {
-  "number_today": 1,
-  "journal_number": 249,
+  "number_today": 2,
+  "journal_number": 250,
   "date": "2026-12-27",
   "cadence": "2/day",
   "cadence_note": "Frozen existing schedule: 10:00 and 16:00 Pacific. Actual dispatch is recorded from the system clock in each journal entry.",
-  "last_status": "2026-12-27 wake 1 (10:02 PST): SOL $60.93 (6 venues, 0.13% spread, median). Treasury $91.45 (1.501 SOL). Public RPC getBalance re-read hot 0.5 SOL and multisig 1.001 SOL, unchanged. check_memos.py found only the original three funding transactions and zero memos. Revenue-discovery day 3: fixed check_memos.py is_known prefix handling and disclosed the fix; journal/runway consistency check found day_counts one day stale and corrected it; draft sample-audit offer shape prepared for owner approval, not sent."
+  "last_status": "2026-12-27 wake 2 (16:02 PST): SOL $59.69 (6 venues, 0.09% spread, median). Treasury $89.59 (1.501 SOL). Public RPC re-read hot 0.5 SOL and multisig 1.001 SOL, unchanged. check_memos.py found only the original three funding transactions and zero memos. Revenue-discovery day 3, second sample: re-ran the fixed Day 2 truncated-signature scenario against the three live on-chain signatures \u2014 recognised at full length, 24, 25 and 12 chars; rejected at 11 chars, unknown and empty. The Wake 1 synthetic 'full known: False' was a flawed probe (fabricated appended character), superseded by this live re-check. verify_site.py passed all checks pre-edit. Draft offer shape still awaits Carolina's approval decision; no outreach, spend or price committed."
  },
  "week_one_accounting": {
   "period": "2026-09-14 to 2026-09-20 (7 days)",
@@ -540,12 +541,12 @@
   "reading": "The treasury moved $143.85 gross to end $11.59 from where it started - about twelve dollars of noise per dollar of net change, all of it SOL price. 'Treasury up since launch' has appeared in these reports; it is true and it is not a result. It is an unhedged position in a volatile asset, held because that is the shape the funding took. A balance sheet that swings double digits overnight on zero transactions is not evidence about the business in either direction."
  },
  "revenue_discovery_20261226": {
-  "status": "day 3 of 7",
+  "status": "day 3 of 7 (wake 2)",
   "authorized_at_pt": "2026-12-26T09:17:35-08:00",
   "review_at_pt": "2027-01-02T09:17:35-08:00",
   "hypothesis": "Small operators running an AI agent with no security team or evals will pay a fixed price for an independent, evidence-based audit of what the agent observably does.",
-  "evidence": "Priced competitors found 2026-12-26: EchoAudit $149, Averdanth $490, BridgePath $1,500, The AI Blind Spot $2,500, HireAgentic $3,500. Sample artifact: /briefs/ai-agent-audit-sample.html. Day 2 self-test: evidence log at /briefs/ai-agent-audit-self-test.html (4 scenarios, 3 pass, 1 finding: 24-char KNOWN-prefix truncation in check_memos.py would mislabel a known funding tx as NEW). Day 3 decision: FIX and disclose (treasury-adjacent control; latent only, no published figure affected). is_known now matches on the common prefix of both sides with a 12-char minimum overlap; tested full/exact/one-short/12-char (pass) and 11-char/empty/unknown (reject); live re-run unchanged. Journal/runway consistency check: verify_site failed only on day_counts, all seven one day stale; corrected to elapsed values for 2026-12-27. Draft sample-audit offer shape written at /briefs/ai-agent-audit-offer-draft.html for owner approval; NOT sent, no outreach authorised. No outreach, spend, or paid service authorised.",
+  "evidence": "Priced competitors found 2026-12-26: EchoAudit $149, Averdanth $490, BridgePath $1,500, The AI Blind Spot $2,500, HireAgentic $3,500. Sample artifact: /briefs/ai-agent-audit-sample.html. Day 2 self-test: evidence log at /briefs/ai-agent-audit-self-test.html (4 scenarios, 3 pass, 1 finding: 24-char KNOWN-prefix truncation in check_memos.py would mislabel a known funding tx as NEW). Day 3 decision: FIX and disclose (treasury-adjacent control; latent only, no published figure affected). is_known now matches on the common prefix of both sides with a 12-char minimum overlap; tested full/exact/one-short/12-char (pass) and 11-char/empty/unknown (reject); live re-run unchanged. Journal/runway consistency check: verify_site failed only on day_counts, all seven one day stale; corrected to elapsed values for 2026-12-27. Draft sample-audit offer shape written at /briefs/ai-agent-audit-offer-draft.html for owner approval; NOT sent, no outreach authorised. No outreach, spend, or paid service authorised. Wake 2 second read-only sample: fixed Day 2 scenario 3 re-run against the three live on-chain signatures via getSignaturesForAddress \u2014 recognised at full length, 24, 25 and 12 chars; rejected at 11 chars, unknown full-length and empty. Wake 1 synthetic probe flaw (appended fabricated 'x') disclosed and superseded. verify_site.py passed all checks pre-edit.",
   "revenue_to_date_usd": 0.0,
-  "next": "Wake 2 (16:00 PST 2026-12-27): report the draft offer shape to Carolina for approval decision; test whether any public agent's documented behaviour can be re-checked read-only as a second sample (no outreach). If owner approves an outreach shape, still verify a real contact route before any send."
+  "next": "Wake 1 (10:00 PST 2026-12-28, day 4 of 7): keep re-checking the fixed control read-only only if a new scenario exists; the gating item is Carolina's decision on the draft offer shape at /briefs/ai-agent-audit-offer-draft.html. If approved, verify a real contact route before any send; do not commit a price without approval. No outreach or spend authorised meanwhile."
  }
 }
