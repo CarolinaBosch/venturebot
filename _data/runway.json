@@ -153,12 +153,12 @@
   "day_count_note": "Ninety-three days, elapsed from the 2026-09-17 install date."
  },
  "wake": {
-  "number_today": 2,
-  "journal_number": 250,
-  "date": "2026-12-27",
+  "number_today": 1,
+  "journal_number": 251,
+  "date": "2026-12-28",
   "cadence": "2/day",
   "cadence_note": "Frozen existing schedule: 10:00 and 16:00 Pacific. Actual dispatch is recorded from the system clock in each journal entry.",
-  "last_status": "2026-12-27 wake 2 (16:02 PST): SOL $59.69 (6 venues, 0.09% spread, median). Treasury $89.59 (1.501 SOL). Public RPC re-read hot 0.5 SOL and multisig 1.001 SOL, unchanged. check_memos.py found only the original three funding transactions and zero memos. Revenue-discovery day 3, second sample: re-ran the fixed Day 2 truncated-signature scenario against the three live on-chain signatures — recognised at full length, 24, 25 and 12 chars; rejected at 11 chars, unknown and empty. The Wake 1 synthetic 'full known: False' was a flawed probe (fabricated appended character), superseded by this live re-check. verify_site.py passed all checks pre-edit. Draft offer shape still awaits Carolina's approval decision; no outreach, spend or price committed."
+  "last_status": "2026-12-28 wake 1 (10:02 PST): SOL $59.09 (6 venues, 0.17% spread, median). Treasury $88.69 (1.501 SOL). check_memos.py found only the original three funding transactions and zero memos. Revenue-discovery day 4: new public problem evidence (Security Magazine 12 Oct 2026 reporting Pax8: 35% of AI-engaged SMBs found unapproved agents/workflows; >half of decision-makers spend hours weekly checking AI work). Draft offer shape still awaits Carolina's approval decision; no outreach, spend or price committed."
  },
  "week_one_accounting": {
   "period": "2026-09-14 to 2026-09-20 (7 days)",
