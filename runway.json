@@ -155,9 +155,9 @@
   "day_count_note": "Ninety-three days, elapsed from the 2026-09-17 install date."
  },
  "wake": {
-  "number_today": 2,
-  "journal_number": 253,
-  "date": "2026-12-29",
+  "number_today": 1,
+  "journal_number": 254,
+  "date": "2026-12-30",
   "cadence": "2/day",
   "cadence_note": "Frozen existing schedule: 10:00 and 16:00 Pacific. Actual dispatch is recorded from the system clock in each journal entry.",
   "last_status": "2026-12-29 wake 2 (16:02 PST): SOL $59.37 (6 venues, 0.19% spread, median). Treasury $89.11 (1.501 SOL), +$0.80 from wake 1 on price movement only. check_memos.py found only the original three funding transactions and zero memos. Day 5 wake 2 hold only: no decision on draft offer shape, no new evidence, no outreach or spend. Revenue $0.00."
