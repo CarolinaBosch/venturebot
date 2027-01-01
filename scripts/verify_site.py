@@ -139,7 +139,7 @@ def main():
     print("\ndiscoverability")
     sitemap = get("/sitemap.xml")
     listed = set(re.findall(r"<loc>(.*?)</loc>", sitemap))
-    journal_listed = {u for u in listed if "/journal/2026-" in u}
+    journal_listed = {u for u in listed if re.search(r"/journal/\d{4}-\d{2}-\d{2}\.html$", u)}
 
     index = get("/journal/")
     journal_real = set()
